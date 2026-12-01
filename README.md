@@ -14,3 +14,11 @@ back-rank terms, and a trade term. Talks to the environment over HTTP
 
 Eval structure informed by the ideas in the kit's checkers-lite house engine
 (material 100 / king 300 plus rank bonuses); all code here is original.
+
+v2 (1 Dec 2026): draw-aversion in the evaluation — when 20+ plies have passed
+without a capture, the score is shifted toward a draw in proportion to the
+material advantage, so a winning side hunts a capture instead of shuffling
+into the automatic 40-ply draw, and a losing side steers toward it.
+Practice trial-0 (kitfresh82, compressed main.py): Elo 1252 (W5/D14/L5),
+no time losses; paired match vs v1 on a fixed seed reached higher levels
+(6: 5 games, 7: 3 games) than v1 (6: 2 games).
